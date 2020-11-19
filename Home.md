@@ -8,4 +8,4 @@ Welcome to the assessment wiki!
 
 ##診断結果
 
-[こちら](results)
+[こちら](診断結果一覧)
